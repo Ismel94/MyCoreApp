@@ -4,3 +4,11 @@
 Button.-primary {
   font-size: 18;
 }
+Label {
+  text-align: center;
+  color: red;
+  font-size: 25%;
+}
+.box {
+  padding: 20%;
+}
